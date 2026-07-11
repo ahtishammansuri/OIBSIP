@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Travel Landing Page</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- Navbar -->
+
+<nav>
+
+<div class="logo">TravelX</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#gallery">Destinations</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<!-- Hero Section -->
+
+<section class="hero" id="home">
+
+<h1>Explore The World</h1>
+
+<p>Travel with us and discover amazing places around the globe.</p>
+
+<button>Get Started</button>
+
+</section>
+
+<!-- Features Section -->
+
+<section class="features">
+
+<h2>Why Choose Us?</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Best Destinations</h3>
+<p>Explore the world's most beautiful places with us.</p>
+</div>
+
+<div class="card">
+<h3>Affordable Price</h3>
+<p>Enjoy your dream vacation at budget-friendly prices.</p>
+</div>
+
+<div class="card">
+<h3>24/7 Support</h3>
+<p>Our team is available anytime to help you.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- Gallery -->
+
+<section class="gallery" id="gallery">
+
+<h2>Popular Destinations</h2>
+
+<div class="gallery-container">
+
+<div class="place">
+<img src="https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?w=600" alt="Goa">
+<h3>Goa</h3>
+</div>
+
+<div class="place">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600" alt="Manali">
+<h3>Manali</h3>
+</div>
+
+<div class="place">
+<img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600" alt="Dubai">
+<h3>Dubai</h3>
+</div>
+
+</div>
+
+</section>
+
+<!-- About -->
+
+<section class="about" id="about">
+
+<h2>About TravelX</h2>
+
+<p>
+TravelX helps travelers discover amazing destinations with affordable tour packages,
+comfortable stays, and unforgettable experiences.
+</p>
+
+</section>
+
+<!-- Testimonials -->
+
+<section class="testimonials">
+
+<h2>What Our Customers Say</h2>
+
+<div class="testimonial-container">
+
+<div class="testimonial">
+<h3>Rahul Sharma</h3>
+<p class="stars">★★★★★</p>
+<p>"Amazing experience! Everything was well planned and affordable."</p>
+</div>
+
+<div class="testimonial">
+<h3>Priya Singh</h3>
+<p class="stars">★★★★★</p>
+<p>"Best travel service. I enjoyed every moment of my trip."</p>
+</div>
+
+<div class="testimonial">
+<h3>Aman Verma</h3>
+<p class="stars">★★★★★</p>
+<p>"Highly recommended for family vacations and holidays."</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- Contact -->
+
+<section class="contact" id="contact">
+
+<h2>Contact Us</h2>
+
+<p>Have any questions? We'd love to hear from you.</p>
+
+<form id="contactForm">
+
+<input type="text" id="name" placeholder="Enter Your Name" required>
+
+<input type="email" id="email" placeholder="Enter Your Email" required>
+
+<textarea id="message" rows="5" placeholder="Write Your Message" required></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+<p>© 2026 TravelX | All Rights Reserved</p>
+
+</footer>
+
+<script>
+
+document.getElementById("contactForm").addEventListener("submit", function(e){
+
+e.preventDefault();
+
+alert("Thank you! Your message has been sent successfully.");
+
+this.reset();
+
+});
+
+</script>
+
+</body>
+</html>
